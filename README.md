@@ -2,6 +2,10 @@
 
 Bộ cài chính thức và thông tin cập nhật có chữ ký cho ReplayStream Commercial trên Windows.
 
+**[TẢI EXE 1.6.1 — KHÁCH CHỈ CẦN CÀI FILE NÀY](https://github.com/hailong01/replaystream-releases/releases/download/v1.6.1/ReplayStream-Setup-x64-1.6.1.exe)**
+
+FFmpeg/FFprobe đã có sẵn. Bản 1.6.1 sửa lỗi TLS kết nối Facebook và có chế độ **Máy yếu · 720p tiết kiệm**. [PDF hướng dẫn 27 trang](https://github.com/hailong01/replaystream-releases/releases/download/v1.6.1/ReplayStream-1.6.0-Huong-dan-chi-tiet-co-anh.pdf) áp dụng cho 1.6.1; tài liệu nguồn/ZIP chỉ để tham khảo, khách không cần tải để cài.
+
 **[Tải phiên bản mới nhất](https://github.com/hailong01/replaystream-releases/releases/latest)** · Gia hạn / hỗ trợ: **Zalo 0984 191 333**.
 
 ## Cấu hình máy: chọn theo cách phát
@@ -36,7 +40,7 @@ Các dòng trên là **khuyến nghị tư vấn, không phải kết quả ch�
 
 ### Phần mềm và GPU
 
-- Cần Microsoft Edge WebView2 Runtime và FFmpeg/FFprobe tương thích. Không cần cài Python hoặc Node để dùng bộ cài khách. Bộ cài hiện không kèm FFmpeg; xem hướng dẫn trong ứng dụng.
+- Cần Microsoft Edge WebView2 Runtime và FFmpeg/FFprobe tương thích. Không cần cài Python hoặc Node để dùng bộ cài khách. Bộ cài từ 1.5.5 có sẵn FFmpeg/FFprobe; dùng 1.6.1 trở lên để có bản sửa kết nối TLS Facebook.
 - Bản Windows dành cho CPU Intel/AMD x64. Chưa kiểm chứng Windows ARM64; không có bản chạy trực tiếp trên macOS, Linux, Android hoặc iPhone.
 - Chế độ GPU chỉ dùng khi bộ mã hóa H.264 và driver hoạt động qua bài kiểm tra của tool. Tên card không đủ để bảo đảm khả năng mã hóa hoặc số phiên đồng thời.
 - Đã thử bộ mã hóa NVIDIA NVENC trên RTX 3060 Laptop. Intel Quick Sync/AMD AMF còn phụ thuộc GPU, driver và bản FFmpeg trên từng máy. Số phiên mã hóa GPU có thể chịu giới hạn của phần cứng/driver; xem [tài liệu NVIDIA](https://docs.nvidia.com/video-technologies/video-codec-sdk/13.1/nvenc-application-note/index.html).
@@ -54,7 +58,7 @@ Các con số upload trong bảng dành cho **1080p30, video 6.000 kbps và audi
 
 ## Đã kiểm tra thực tế những gì?
 
-Ngày 04/11/2026: thử cục bộ trên Ryzen 7 5800H, 8 nhân / 16 luồng; Windows 10 Pro 64-bit; RAM Windows ghi nhận khoảng 28 GB; RTX 3060 Laptop và Radeon tích hợp.
+Số liệu lịch sử với bộ phát thời điểm 04/11/2026, không phải phép đo bản 1.6.1: thử cục bộ trên Ryzen 7 5800H, 8 nhân / 16 luồng; Windows 10 Pro 64-bit; RAM Windows ghi nhận khoảng 28 GB; RTX 3060 Laptop và Radeon tích hợp.
 
 Video mẫu tự tạo 1440 x 2560 được đưa về 1080 x 1920, 30 fps, cấu hình video 6.000 kbps + AAC. Mỗi lượt dùng clip khoảng 12 giây, nhận bằng RTMP vòng lặp trên cùng máy. Kết quả:
 
